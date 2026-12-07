@@ -1,0 +1,14 @@
+{
+  "name": "readings",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartHome readings and hub alert service for RSIOT lab 7",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: readings-config
+  namespace: gitops29
+  labels:
+    org.bstu.course: RSIOT
+    org.bstu.variant: "29"
+    org.bstu.slug: "230238-v29"
+data:
+  ALERT_THRESHOLD_C: "45"
+  APP_VERSION: "0.1.0"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: readings
+  namespace: gitops29
+  labels:
+    app: readings
+    org.bstu.course: RSIOT
+    org.bstu.variant: "29"
+    org.bstu.slug: "230238-v29"
+spec:
+  type: ClusterIP
+  selector:
+    app: readings
+  ports:
+    - name: http
+      port: 8109
+      targetPort: 8109
+      protocol: TCP
