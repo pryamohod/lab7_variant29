@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -22,9 +23,9 @@ spec:
     metadata:
       labels:
         app: readings
-    org.bstu.course: RSIOT
-    org.bstu.variant: "29"
-    org.bstu.slug: "230238-v29"
+        org.bstu.course: RSIOT
+        org.bstu.variant: "29"
+        org.bstu.slug: "230238-v29"
     spec:
       terminationGracePeriodSeconds: 30
       containers:
