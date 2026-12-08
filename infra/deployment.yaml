@@ -30,7 +30,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
         - name: readings
-          image: ghcr.io/pryamohod/readings:b48655352f23f1ed777b27e61e06cc3ed13dafd3
+          image: ghcr.io/pryamohod/readings:444514d71816b16ffa44f79fe280727f1170ac4b
           imagePullPolicy: Always
           ports:
             - name: http
