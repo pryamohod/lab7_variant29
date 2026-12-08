@@ -36,6 +36,7 @@ app.get('/', (_req, res) => {
     version: APP_VERSION,
     variant: Number(STU_VARIANT),
     endpoints: ['POST /hubs/:id/heartbeat', 'GET /hubs/:id/alerts']
+    demoMessage: 'message for the test',
   });
 });
 
