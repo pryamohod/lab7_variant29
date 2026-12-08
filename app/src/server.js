@@ -32,10 +32,9 @@ app.get('/health/ready', (_req, res) => {
 
 app.get('/', (_req, res) => {
   res.json({
-    service: 'readings',
+    service: 'readings+',
     version: APP_VERSION,
     variant: Number(STU_VARIANT),
-    demoMessage: 'message for the test',
     endpoints: ['POST /hubs/:id/heartbeat', 'GET /hubs/:id/alerts']
   });
 });
