@@ -32,9 +32,11 @@ app.get('/health/ready', (_req, res) => {
 
 app.get('/', (_req, res) => {
   res.json({
-    service: 'readings+',
+    service: 'readings',
     version: APP_VERSION,
     variant: Number(STU_VARIANT),
+    demoMessage: 'GITOPS AUTO-SYNC SUCCESS - VERSION 0.1.0',
+    deployedBy: 'github-actions-and-argocd',
     endpoints: ['POST /hubs/:id/heartbeat', 'GET /hubs/:id/alerts']
   });
 });
