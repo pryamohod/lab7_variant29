@@ -10,7 +10,7 @@ metadata:
     org.bstu.variant: "29"
     org.bstu.slug: "230238-v29"
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: readings
