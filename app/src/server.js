@@ -35,8 +35,8 @@ app.get('/', (_req, res) => {
     service: 'readings',
     version: APP_VERSION,
     variant: Number(STU_VARIANT),
-    endpoints: ['POST /hubs/:id/heartbeat', 'GET /hubs/:id/alerts']
     demoMessage: 'message for the test',
+    endpoints: ['POST /hubs/:id/heartbeat', 'GET /hubs/:id/alerts']
   });
 });
 
