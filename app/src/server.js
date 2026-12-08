@@ -86,6 +86,8 @@ async function shutdown(signal) {
   process.exit(0);
 }
 
+
+
 async function start() {
   log('start', {
     STU_ID, STU_VARIANT, port: PORT, version: APP_VERSION,
